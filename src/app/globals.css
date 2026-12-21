@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+}
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { @apply bg-white text-ink antialiased; font-feature-settings: 'ss01', 'cv11'; }
+:focus-visible { outline: 3px solid #2cc4b0; outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.16em] text-teal-600; }
+  .h-display { @apply font-display text-navy-900 tracking-tight; }
+  .btn { @apply whitespace-nowrap inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-colors min-h-[44px]; }
+  .btn-primary { @apply btn bg-navy-800 text-white hover:bg-navy-700; }
+  .btn-teal { @apply btn bg-teal-500 text-white hover:bg-teal-600; }
+  .btn-ghost { @apply btn border border-navy-100 bg-white text-navy-800 hover:border-navy-200 hover:bg-navy-50; }
+  .card { @apply rounded-2xl border border-navy-100/70 bg-white p-6 shadow-card; }
+  .prose-x p { @apply mb-4 leading-relaxed text-slate-700; }
+  .prose-x h2 { @apply mt-10 mb-3 font-display text-2xl text-navy-900; }
+  .prose-x ul { @apply mb-4 space-y-2; }
+  .prose-x li { @apply relative pl-6 text-slate-700 leading-relaxed; }
+  .prose-x li::before { content: ''; @apply absolute left-0 top-[0.6em] h-2 w-2 rounded-full bg-teal-400; }
+  .field { @apply w-full rounded-xl border border-navy-100 bg-white px-4 py-3 text-[15px] text-ink placeholder:text-slate-400 focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100; }
+  .label { @apply mb-1.5 block text-sm font-medium text-navy-900; }
+  .fade-up { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.iris { background: radial-gradient(circle at 50% 50%, #0a1838 0 18%, #14a897 19% 34%, #2a4d8f 35% 52%, transparent 53%); }

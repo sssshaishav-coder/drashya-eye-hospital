@@ -73,15 +73,6 @@ export const doctors: Doctor[] = [
     ],
     interests: ['Comprehensive eye examination', 'Cataract care', 'Diabetic eye screening'],
   },
-  {
-    slug: 'dr-taral-shah',
-    name: 'Dr. Taral Shah',
-    qualifications: 'Qualifications pending verification',
-    verified: false,
-    role: 'Consultant',
-    bio: ['Profile, qualifications and photograph to be added after verification.'],
-    interests: [],
-  },
 ];
 
 export const waLink = (message: string) =>

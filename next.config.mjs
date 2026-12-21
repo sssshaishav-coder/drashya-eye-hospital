@@ -11,6 +11,7 @@ export default {
   async redirects() {
     return [
       { source: '/eye-treatments/emergency-eye-care', destination: '/emergency-eye-care', permanent: true },
+      { source: '/doctors/dr-taral-shah', destination: '/doctors', permanent: true },
       { source: '/our-doctors', destination: '/doctors', permanent: true },
       { source: '/patient-resources', destination: '/patient-education', permanent: true },
     ];

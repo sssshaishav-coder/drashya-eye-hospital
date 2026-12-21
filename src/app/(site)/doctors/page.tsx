@@ -5,15 +5,15 @@ import { doctors } from '@/lib/site';
 import { PageHero, CtaBand } from '@/components/ui';
 
 export const metadata = meta({
-  title: 'Our Eye Doctors – Ophthalmologists at Drashya Eye Hospital, Vadodara',
-  description: 'Meet the ophthalmologists at Drashya Eye Hospital, VIP Road, Karelibaug — Dr. Kuntal Shah (MBBS, D.O., DNB) and Dr. Taral Shah.',
+  title: 'Our Eye Doctor – Dr. Kuntal Shah, Ophthalmologist | Drashya Eye Hospital, Vadodara',
+  description: 'Meet Dr. Kuntal Shah (MBBS, D.O., DNB), lead ophthalmologist at Drashya Eye Hospital, VIP Road, Karelibaug, Vadodara.',
   path: '/doctors',
 });
 
 export default function Page() {
   return (
     <>
-      <PageHero eyebrow="Our doctors" title="Ophthalmologists you can talk to" crumbs={[{ name: 'Doctors', path: '/doctors' }]} />
+      <PageHero eyebrow="Our doctors" title="An ophthalmologist you can talk to" crumbs={[{ name: 'Doctors', path: '/doctors' }]} />
       <div className="container-x mt-12 grid gap-6 md:grid-cols-2">
         {doctors.map((d) => (
           <Link key={d.slug} href={`/doctors/${d.slug}`} className="card group flex flex-col gap-5 hover:border-teal-200 sm:flex-row">

@@ -10,7 +10,7 @@
 ```
 /                         Home
 /about · /facilities · /technology
-/doctors · /doctors/dr-kuntal-shah · /doctors/dr-taral-shah
+/doctors · /doctors/dr-kuntal-shah
 /eye-treatments           Hub (all 40)        /eye-treatments/{slug} ×39
 /eye-diseases · /eye-surgery                  Filtered hubs
 /emergency-eye-care       Dedicated page (24×7)

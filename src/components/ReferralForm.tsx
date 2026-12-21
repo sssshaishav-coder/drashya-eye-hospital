@@ -57,7 +57,7 @@ export function ReferralForm() {
         <F id="patient_age" label="Age" type="number" min={0} max={120} />
         <div><label htmlFor="category" className="label">Referral for</label><select id="category" name="category" className="field">{CATS.map((c) => <option key={c}>{c}</option>)}</select></div>
         <div><label htmlFor="urgency" className="label">Urgency</label><select id="urgency" name="urgency" className="field"><option value="routine">Routine</option><option value="soon">Within a week</option><option value="urgent">Urgent (same day)</option></select></div>
-        <div><label htmlFor="preferred" className="label">Preferred consultation</label><select id="preferred" name="preferred_consultation" className="field"><option>Any available doctor</option><option>Dr. Kuntal Shah</option><option>Dr. Taral Shah</option></select></div>
+        <div><label htmlFor="preferred" className="label">Preferred consultation</label><select id="preferred" name="preferred_consultation" className="field"><option>Any available doctor</option><option>Dr. Kuntal Shah</option></select></div>
         <div className="sm:col-span-2"><label htmlFor="notes" className="label">Reason for referral / brief clinical note</label><textarea id="notes" name="notes" rows={3} maxLength={1000} className="field" placeholder="Minimum necessary clinical information" /></div>
         <div className="sm:col-span-2"><label htmlFor="report" className="label">Upload reports (optional · PDF/JPG/PNG · max 5 MB)</label><input id="report" name="report" type="file" accept=".pdf,.jpg,.jpeg,.png" className="field file:mr-3 file:rounded-full file:border-0 file:bg-navy-50 file:px-3 file:py-1" /></div>
       </fieldset>

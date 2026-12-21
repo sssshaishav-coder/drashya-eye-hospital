@@ -39,7 +39,6 @@ Meta Business Manager → WhatsApp → add +91 90994 88860 (it must not be activ
 ## 7. Pre-launch checklist
 - [ ] Clinical review of all 40 speciality and 17 symptom pages by Dr. Kuntal Shah
 - [ ] Confirm availability of "unconfirmed" specialities (set in `specialities.ts`)
-- [ ] Dr. Taral Shah qualifications and photo
 - [ ] Confirm which doctor appears in the supplied portraits
 - [ ] Postcode and exact map pin (`site.ts`)
 - [ ] Equipment models; LASIK arrangement with Ultimate Vision Laser Centre; home-visit service

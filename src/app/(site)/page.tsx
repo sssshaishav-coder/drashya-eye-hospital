@@ -120,7 +120,7 @@ export default function Home() {
       {/* DOCTORS */}
       <section className="container-x mt-20">
         <p className="eyebrow">Our doctors</p>
-        <h2 className="h-display mt-2 text-3xl sm:text-4xl">Meet the team</h2>
+        <h2 className="h-display mt-2 text-3xl sm:text-4xl">Meet your ophthalmologist</h2>
         <div className="mt-8 grid gap-5 sm:grid-cols-2">
           {doctors.map((d) => (
             <Link key={d.slug} href={`/doctors/${d.slug}`} className="card flex items-center gap-5 hover:border-teal-200">

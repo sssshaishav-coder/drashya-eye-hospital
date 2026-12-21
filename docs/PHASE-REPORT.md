@@ -5,7 +5,7 @@ Legend: ✅ working now · 🔑 built, needs credentials · ⏳ needs hospital i
 | Phase | Built | Working now | Needs credentials | Still to do / verify | How to test |
 |---|---|---|---|---|---|
 | 1 Research & IA | Findings + site map (`INFORMATION-ARCHITECTURE.md`) | ✅ | — | ⏳ legacy site is parked | — |
-| 2 Design & homepage | Navy/turquoise design system, mobile-first, real photos, mobile action bar | ✅ | — | ⏳ professional photos of equipment, Dr. Taral Shah photo; confirm which doctor is in the supplied portraits | Open `/` at 390 px and 1440 px |
+| 2 Design & homepage | Navy/turquoise design system, mobile-first, real photos, mobile action bar | ✅ | — | ⏳ professional photos of equipment; confirm which doctor is in the supplied portraits | Open `/` at 390 px and 1440 px |
 | 3 Pages | 39 speciality + emergency, 17 symptom, 11 locality, doctors, facilities, technology, insurance, FAQ, education, contact, booking, legal | ✅ 108 static pages | — | ⏳ clinical review of all medical copy; confirm availability of the 13 "unconfirmed" specialities; postcode & map pin | Browse; every page has unique title/description |
 | SEO | MedicalClinic/LocalBusiness, Physician, MedicalWebPage, MedicalProcedure, FAQ (visible only), Breadcrumb schema; sitemap; robots (AI crawlers allowed); canonicals; llms.txt | ✅ | 🔑 GSC/Bing verification codes, GA4 ID | Link website from GBP with `?utm_source=gbp` | Rich Results Test on any treatment page |
 | 4 Database & CMS | `supabase/schema.sql`: 23 tables, RLS on all, roles, audit log, private storage | ✅ code | 🔑 Supabase project | Add staff users | Run schema, add staff row, sign in at `/admin` |

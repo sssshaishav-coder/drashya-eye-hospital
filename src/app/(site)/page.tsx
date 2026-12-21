@@ -119,7 +119,7 @@ export default function Home() {
 
       {/* DOCTORS */}
       <section className="container-x mt-20">
-        <p className="eyebrow">Our doctors</p>
+        <p className="eyebrow">Our doctor</p>
         <h2 className="h-display mt-2 text-3xl sm:text-4xl">Meet your ophthalmologist</h2>
         <div className="mt-8 grid gap-5 sm:grid-cols-2">
           {doctors.map((d) => (

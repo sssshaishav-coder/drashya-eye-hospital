@@ -111,7 +111,7 @@ function rules(q: string, lang: Lang): Reply {
   if (/insur|cashless|mediclaim|tpa|vmc|बीमा|कैशलेस|વીમ|કેશલેસ/.test(t)) return { reply: R.insurance[lang], links: [{ label: 'Check eligibility', href: '/insurance' }], mode: 'rules' };
   if (/book|appointment|अपॉइंटमेंट|એપોઇન્ટમેન્ટ/.test(t)) return { reply: R.book[lang], offerBooking: true, mode: 'rules' };
   if (/human|person|staff|reception|talk to|call me|इंसान|बात|વાત/.test(t)) return { reply: R.human[lang], mode: 'rules' };
-  if (/doctor|dr\.?|डॉक्टर|ડૉક્ટર/.test(t) && !/should|need|कब/.test(t)) return { reply: `Our ophthalmologists: ${doctors.map((d) => `${d.name}${d.verified ? ` (${d.qualifications})` : ''}`).join(' and ')}.`, links: [{ label: 'Our doctors', href: '/doctors' }], mode: 'rules' };
+  if (/doctor|dr\.?|डॉक्टर|ડૉક્ટર/.test(t) && !/should|need|कब/.test(t)) return { reply: `Consultations at Drashya Eye Hospital are with ${doctors.map((d) => `${d.name}${d.verified ? ` (${d.qualifications}), ${d.role}` : ''}`).join(' and ')}.`, links: [{ label: 'Dr. Kuntal Shah', href: '/doctors/dr-kuntal-shah' }], mode: 'rules' };
   const hits = retrieve(q, 2);
   if (hits.length) {
     const h = hits[0];

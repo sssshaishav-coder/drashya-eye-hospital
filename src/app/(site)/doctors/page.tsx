@@ -13,7 +13,7 @@ export const metadata = meta({
 export default function Page() {
   return (
     <>
-      <PageHero eyebrow="Our doctors" title="An ophthalmologist you can talk to" crumbs={[{ name: 'Doctors', path: '/doctors' }]} />
+      <PageHero eyebrow="Our doctor" title="An ophthalmologist you can talk to" crumbs={[{ name: 'Our Doctor', path: '/doctors' }]} />
       <div className="container-x mt-12 grid gap-6 md:grid-cols-2">
         {doctors.map((d) => (
           <Link key={d.slug} href={`/doctors/${d.slug}`} className="card group flex flex-col gap-5 hover:border-teal-200 sm:flex-row">

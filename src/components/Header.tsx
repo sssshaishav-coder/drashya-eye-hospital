@@ -8,7 +8,7 @@ import { MenuIcon, CloseIcon, PhoneIcon, AlertIcon } from './Icons';
 const nav = [
   { href: '/eye-treatments', label: 'Treatments' },
   { href: '/symptoms', label: 'Symptoms' },
-  { href: '/doctors', label: 'Doctors' },
+  { href: '/doctors', label: 'Dr. Kuntal Shah' },
   { href: '/technology', label: 'Technology' },
   { href: '/insurance', label: 'Insurance' },
   { href: '/patient-education', label: 'Learn' },

@@ -27,7 +27,7 @@ export default function Page() {
             <li>24×7 emergency eye services</li>
             <li>Cashless and mediclaim assistance; V.M.C.-approved hospital for eligible VMC employees</li>
           </ul>
-          <h2>Our doctors</h2>
+          <h2>Our doctor</h2>
           <ul>{doctors.map((d) => <li key={d.slug}><Link className="font-semibold text-navy-900 underline" href={`/doctors/${d.slug}`}>{d.name}</Link> — {d.qualifications}</li>)}</ul>
           <h2>Visit us</h2>
           <p>{site.address.full} (1st floor).<br />OPD: {site.hours.opd}.<br />{site.hours.emergency}.</p>

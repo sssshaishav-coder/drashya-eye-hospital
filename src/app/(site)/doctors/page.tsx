@@ -18,7 +18,7 @@ export default function Page() {
         {doctors.map((d) => (
           <Link key={d.slug} href={`/doctors/${d.slug}`} className="card group flex flex-col gap-5 hover:border-teal-200 sm:flex-row">
             <div className="relative h-56 w-full shrink-0 overflow-hidden rounded-2xl bg-navy-50 sm:h-44 sm:w-36">
-              {d.photo ? <Image src={d.photo} alt={d.name} fill sizes="200px" className="object-cover object-top" /> : <div className="flex h-full items-center justify-center text-xs text-slate-400">Photo to be added</div>}
+              {d.photo ? <Image src={d.photo} alt={d.name} fill sizes="200px" className="object-cover object-[50%_40%]" /> : <div className="flex h-full items-center justify-center text-xs text-slate-400">Photo to be added</div>}
             </div>
             <div>
               <p className="eyebrow">{d.role}</p>

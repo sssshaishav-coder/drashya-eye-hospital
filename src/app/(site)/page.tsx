@@ -125,7 +125,7 @@ export default function Home() {
           {doctors.map((d) => (
             <Link key={d.slug} href={`/doctors/${d.slug}`} className="card flex items-center gap-5 hover:border-teal-200">
               <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-2xl bg-navy-50">
-                {d.photo ? <Image src={d.photo} alt={d.name} fill sizes="96px" className="object-cover object-top" /> : <span className="iris absolute inset-4 rounded-full opacity-60" />}
+                {d.photo ? <Image src={d.photo} alt={d.name} fill sizes="96px" className="object-cover object-[50%_40%]" /> : <span className="iris absolute inset-4 rounded-full opacity-60" />}
               </div>
               <div><p className="font-display text-xl text-navy-900">{d.name}</p><p className="text-sm text-teal-600">{d.qualifications}</p><p className="mt-1 text-sm text-slate-500">{d.role}</p></div>
             </Link>

@@ -36,7 +36,7 @@ export async function emailReception(subject: string, html: string) {
       const r = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: process.env.EMAIL_FROM || 'Drashya Website <noreply@besteyehospitalvadodara.com>', to, subject, html }),
+        body: JSON.stringify({ from: process.env.EMAIL_FROM || 'Drashya Website <noreply@eyehospitalvadodara.com>', to, subject, html }),
       });
       if (!r.ok) throw new Error(`Resend ${r.status}`);
     });

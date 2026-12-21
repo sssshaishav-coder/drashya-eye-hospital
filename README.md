@@ -1,4 +1,4 @@
-# Drashya Eye Hospital — besteyehospitalvadodara.com
+# Drashya Eye Hospital — eyehospitalvadodara.com
 
 Patient-acquisition website, CRM, referral portal, AI voice/chat assistant and clinically-gated blog engine for Drashya Eye Hospital, VIP Road, Karelibaug, Vadodara.
 

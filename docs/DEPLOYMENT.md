@@ -12,10 +12,10 @@
 ## 2. Vercel
 1. Import the repo, framework Next.js, region `bom1` (in `vercel.json`).
 2. Add all env vars from `.env.example`. Set `CRON_SECRET` (Vercel sends it to `/api/cron/*`).
-3. Domains → add `besteyehospitalvadodara.com` and `www`. At the registrar set `A @ 76.76.21.21` and `CNAME www cname.vercel-dns.com`.
+3. Domains → add `eyehospitalvadodara.com` and `www`. At the registrar set `A @ 76.76.21.21` and `CNAME www cname.vercel-dns.com`.
 
 ## 3. WhatsApp Business Cloud API
-Meta Business Manager → WhatsApp → add +91 90994 88860 (it must not be active in the regular WhatsApp app; migrate or use a new number). Create a permanent System User token → `WHATSAPP_TOKEN`; copy Phone number ID. Webhook URL `https://besteyehospitalvadodara.com/api/whatsapp/webhook`, verify token = `WHATSAPP_VERIFY_TOKEN`, subscribe to `messages`. Submit the 5 templates in table `wa_templates` as **Utility** templates (language: English). Until then, all click-to-WhatsApp buttons already work via wa.me.
+Meta Business Manager → WhatsApp → add +91 90994 88860 (it must not be active in the regular WhatsApp app; migrate or use a new number). Create a permanent System User token → `WHATSAPP_TOKEN`; copy Phone number ID. Webhook URL `https://eyehospitalvadodara.com/api/whatsapp/webhook`, verify token = `WHATSAPP_VERIFY_TOKEN`, subscribe to `messages`. Submit the 5 templates in table `wa_templates` as **Utility** templates (language: English). Until then, all click-to-WhatsApp buttons already work via wa.me.
 
 ## 4. Other keys
 - **Anthropic**: console.anthropic.com → API key → `ANTHROPIC_API_KEY`. Sign a DPA; no patient identifiers are sent (redaction in `src/lib/assistant.ts`).
@@ -26,7 +26,7 @@ Meta Business Manager → WhatsApp → add +91 90994 88860 (it must not be activ
 - **Turnstile** (optional CAPTCHA): add the site key to the forms if spam appears.
 
 ## 5. Google Business Profile (do not create a new listing)
-- Website link: `https://besteyehospitalvadodara.com/?utm_source=gbp` and appointment link `.../book-appointment?utm_source=gbp` — the CRM then records these as **Google Maps** leads.
+- Website link: `https://eyehospitalvadodara.com/?utm_source=gbp` and appointment link `.../book-appointment?utm_source=gbp` — the CRM then records these as **Google Maps** leads.
 - Keep NAP identical to the site: *Drashya Eye Hospital, 7-A, Wagheshwari Society, 1st Floor, Beside SBI, VIP Road, Karelibaug, Vadodara*.
 - Copy the "Ask for reviews" link into `NEXT_PUBLIC_GOOGLE_REVIEW_URL`. Never offer incentives for reviews.
 

@@ -8,7 +8,7 @@
 export const site = {
   name: 'Drashya Eye Hospital',
   tagline: 'Comprehensive Eye Care',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://besteyehospitalvadodara.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://eyehospitalvadodara.com',
   legacyUrl: 'https://drashyaeyehospital.com',
 
   address: {
